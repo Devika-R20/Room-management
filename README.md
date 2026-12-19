@@ -10,7 +10,7 @@ The backend is developed using Java and Spring Boot, with MongoDB used for data 
 
 | Description | Link |
 |---|---|
-| Live Frontend | [Room Management Application](https://room-management-frontend-pzv6bi817-project-cdc8.vercel.app/) |
+| Live Frontend | [Room Management Application](https://room-management-front-end.vercel.app/) |
 | Deployed Backend | [Room Management Backend](https://room-management-backend-ms2f.onrender.com) |
 | Frontend Source Code | [GitHub – Frontend](https://github.com/Devika-R20/Room-management-FrontEnd) |
 | Backend Source Code | [GitHub – Backend](https://github.com/Devika-R20/Room-management-BackEnd) |
